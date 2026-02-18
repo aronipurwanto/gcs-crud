@@ -1,0 +1,4 @@
+google_cloud_service:
+  project_id: "amartha-ewallet-dev-370304"
+  bucket_name: "a-pay-dev-payment-partner-statement"
+  credentials_email: "go-payment-api-api@amartha-ewallet-dev-370304.iam.gserviceaccount.com"
